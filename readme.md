@@ -112,7 +112,7 @@ For initial testing, you can use the following admin credentials:
 Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
 ## Fredy contribution
 My name is awum fredy and this is my contribution
-hey
+hey how are you
 
 
 ## 📞 Support
