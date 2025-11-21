@@ -107,12 +107,10 @@ For initial testing, you can use the following admin credentials:
 *   **Email:** `admin@mentor.edu`
 *   **Password:** `password` (This password is hashed in the database. You might need to re-hash it or use the `hash_password.php` script to create new admin users.)
 
-## 🤝 Contributing
+## 🤝aubred`s Contribution
 
-Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
+my name is Aubred Grace and this my contribution, i have added my name to the readme.dm file
 
-## aubred`s contribution
-my name is Aubred Grace and this is my contribution, i have added my name to the readme.dm file
 ## 📞 Support
 
 If you encounter any issues or have questions, please open an issue on the GitHub repository. (Note: Assuming a GitHub repository for support.)
