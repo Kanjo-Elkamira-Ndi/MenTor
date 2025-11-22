@@ -1,4 +1,4 @@
-# MenTor 🎓
+ # MenTor 🎓
 
 MenTor is a comprehensive web-based student management system designed to streamline academic and administrative processes for educational institutions. It provides functionalities for managing students, courses, enrollments, grades, programs, and schools, offering distinct dashboards for both administrators and students.
 
@@ -110,6 +110,9 @@ For initial testing, you can use the following admin credentials:
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
+
+## Leonora contribution
+My name is Kumbong Leonora Bih and this is my contribution
 
 
 ## 📞 Support
