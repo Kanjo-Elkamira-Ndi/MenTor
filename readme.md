@@ -11,6 +11,7 @@ MenTor is a comprehensive web-based student management system designed to stream
 *   **CA Marks:** Check continuous assessment marks.
 *   **Transcripts:** Access and download academic transcripts.
 *   **Profile Management:** Update personal information.
+*   **Attendance marks:** check attendance daily
 
 ### Admin Features:
 
