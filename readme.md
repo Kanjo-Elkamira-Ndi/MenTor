@@ -110,6 +110,8 @@ For initial testing, you can use the following admin credentials:
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
+## patricia's contribution
+My name is patricia fohnzep and this is my contribution
 
 
 ## 📞 Support
