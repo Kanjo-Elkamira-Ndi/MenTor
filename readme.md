@@ -1,5 +1,5 @@
 # MenTor 🎓
-
+MY first contribution
 MenTor is a comprehensive web-based student management system designed to streamline academic and administrative processes for educational institutions. It provides functionalities for managing students, courses, enrollments, grades, programs, and schools, offering distinct dashboards for both administrators and students.
 
 ## ✨ Features
@@ -11,6 +11,7 @@ MenTor is a comprehensive web-based student management system designed to stream
 *   **CA Marks:** Check continuous assessment marks.
 *   **Transcripts:** Access and download academic transcripts.
 *   **Profile Management:** Update personal information.
+*   **bonus marks:** Check bonus marks.
 
 ### Admin Features:
 
@@ -110,8 +111,8 @@ For initial testing, you can use the following admin credentials:
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
-
-
+## FOUDA' contribution
+I am OYONO this is my contribution to this repo
 ## 📞 Support
 
 If you encounter any issues or have questions, please open an issue on the GitHub repository. (Note: Assuming a GitHub repository for support.)
