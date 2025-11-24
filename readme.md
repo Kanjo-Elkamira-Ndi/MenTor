@@ -111,6 +111,9 @@ For initial testing, you can use the following admin credentials:
 
 Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
 
+## Edward's contribution
+I am Edward Ngalame, and here is my contribution to this reposition
+
 
 ## 📞 Support
 
