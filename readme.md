@@ -109,11 +109,16 @@ For initial testing, you can use the following admin credentials:
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
+git add README.md
+git commit - "Add my name and contribution to read README"
 
+## Youkoue Kerline contribution
+I am Kerline and this is my contribution
 
 ## 📞 Support
 
 If you encounter any issues or have questions, please open an issue on the GitHub repository. (Note: Assuming a GitHub repository for support.)
+
+git push origin main
 
 
