@@ -111,6 +111,9 @@ For initial testing, you can use the following admin credentials:
 
 Contributions are welcome! Please feel free to fork the repository, create pull requests, or open issues for bugs and feature requests.
 
+## KUM BORIS Contribution
+ I am Kum Borise Tham an upcoming developer and this is my comtribution dear alchemy codes.
+
 
 ## 📞 Support
 
